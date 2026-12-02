@@ -2,6 +2,8 @@
 
 A modern, browser-based rebuild of the original ASP.NET Boolean Network simulator. Generate reproducible random networks, edit individual nodes, and explore how their binary states evolve over time.
 
+[Open the live app](https://kumquatpye2.github.io/BooleanNetwork/) · [GitHub repository](https://github.com/KumquatPye2/BooleanNetwork)
+
 No runtime dependencies, server application, account, database, or API keys are needed. All computation and experiment files stay in the browser.
 
 ## Run locally
